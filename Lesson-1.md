@@ -1,4 +1,4 @@
-# Lesson 1: Send to Queue Is an Anti-Pattern.
+# Lesson 1: Send To Queue is an Anti-Pattern.
 
 RabbitMQ is a powerful system and has many impressive features that make it as popular as it is. Typically, people find that they can push messages onto a queue, the message gets delivered - mission accomplished. What many often overlooked is that passing the message through a message broker is where you find the real power of RabbitMQ.
 
